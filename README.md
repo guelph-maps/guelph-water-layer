@@ -1,9 +1,9 @@
 # Guelph Water Layer
 
 Turns the City of Guelph's
-[Stormwater Management Pond](https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData2/FeatureServer/10)
+[Stormwater Management Pond](https://explore.guelph.ca/datasets/43ab33a2f95a4404bb87945cda6b6326_10)
 layer (93 basins kept of 152 rows) and its
-[Watercourse Polygons](https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/15)
+[Watercourse Polygons](https://explore.guelph.ca/datasets/329dd1acf6074d358da2c6d7714200db_15)
 (71 creek corridors, 13 named) into map-tile layers that OpenStreetMap mappers
 can add to the **JOSM** and **iD** editors as a reference overlay, plus a
 weekly page of what OSM is missing.

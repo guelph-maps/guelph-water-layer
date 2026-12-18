@@ -52,10 +52,12 @@ SOURCES = {
 for _s in SOURCES.values():
     _s["url"] = f"{_s['server']}/query?where=1%3D1&outFields=*&outSR=4326&f=geojson"
 
-# The service pages. Guelph's open-data catalogue has no stable item page for
-# these layers, so the FeatureServer URL is what a reader is pointed at.
-DATASET_PAGE = SOURCES["basins"]["server"]
-CREEKS_PAGE = SOURCES["creeks"]["server"]
+# The layers' pages in Guelph's open-data catalogue, by item id (the
+# guelph::<slug> form follows the title). Not the FeatureServer URLs: by
+# 2026-12-18 the City had disabled the Services Directory, so a browser gets a
+# 403 there, though the ?f= API the download uses still answers.
+DATASET_PAGE = "https://explore.guelph.ca/datasets/43ab33a2f95a4404bb87945cda6b6326_10"
+CREEKS_PAGE = "https://explore.guelph.ca/datasets/329dd1acf6074d358da2c6d7714200db_15"
 # This layer REDISTRIBUTES City data as published tiles, and the licence
 # attaches a required attribution to that. It is carried on the landing page
 # and the gap page. See the README section "Licence"; it is a condition, not a
